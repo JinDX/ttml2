@@ -7406,7 +7406,7 @@ in which case a data fragment is represented using the <specref ref="embedded-co
 The <specref ref="embedded-content-vocabulary-audio"/>,
 <specref ref="embedded-content-vocabulary-font"/>, and
 <specref ref="embedded-content-vocabulary-image"/> elements are specialized elements used to
-to reference specific types of embedded content.
+reference specific types of embedded content.
 The <specref ref="embedded-content-vocabulary-resources"/> element is used to
 group definitions of embedded content for reference by subsequent elements.
 The <specref ref="embedded-content-vocabulary-source"/> element may be used to
@@ -15608,7 +15608,7 @@ to the <code>Char</code> production defined by <bibref ref="xml10"/>, &sect;2.2.
 is not supported by this syntax; rather, authors are expected to either (1) directly encode the character
 using the document encoding or (2) use an XML character reference according to
 <bibref ref="xml10"/>, &sect;4.1. When a syntactically significant character needs to be used
-without its normal syntactic interpretation, it may be be escaped using the backslash
+without its normal syntactic interpretation, it may be escaped using the backslash
 (reverse solidus) <code>escape</code> non-terminal specified above.</p>
 <p>When using the backslash (reverse solidus) <code>escape</code> non-terminal, the above syntax does
 not place any restriction on what character may be escaped, e.g., <code>\\[\n\r\f0-9a-f]</code> are
@@ -25860,7 +25860,7 @@ begin time; furthermore, the temporal intervals of any two child <loc href="#isd
 syntax that consists of two pixel-valued <loc href="#style-value-length">&lt;length&gt;</loc> expressions, in which case, the specified value
 expresses the <termref def="defs-spatial-extent">spatial extent</termref> of the root container region as defined by
 <specref ref="root-container-region-semantics-resolution"/>,
-where this <termref def="defs-spatial-extent">spatial extent</termref> applies globally to each each constituent
+where this <termref def="defs-spatial-extent">spatial extent</termref> applies globally to each constituent
 <loc href="#terms-intermediate-synchronic-document">Intermediate Synchronic Document</loc> represented by a child <el>isd:isd</el> element.</p>
 <p>If the <att>size</att> attribute is specified, then it must be a non-negative integer corresponding to the number of
 <loc href="#isd-vocabulary-isd"><el>isd:isd</el></loc> child elements.
